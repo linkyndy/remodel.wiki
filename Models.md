@@ -13,9 +13,11 @@ These methods are actually instance methods, so they are available only on insta
 Method name | Example usage | Description
 --- | --- | ---
 `save()` | `obj.save()` | Saves the object to the database. _NOTE:_ It does not save related objects!
+`update(**kwargs)` | `obj.update(field1=value1, field2=value2)` | Updates the object by adding `kwargs` field-value pairs to the object and saving the object to the database.
 `delete()` | `obj.delete()` | Removes the object from the database and attempts to remove any references to it contained by other objects. _NOTE:_ It does not remove related objects!
    | `obj[field] = value`| Adds `field` with `value` to the object.
    | `obj[field]`| Retrieves the value of `field`.
+`get(field[, default])` | `obj.get(field)` or `obj.get(field, default_value)` | Retrieves the value of `field`, or `default`, if `field` is not set on the object. If no `default` is given, it is assumed to be `None`. This method never raises a `KeyError`.
    | `del obj[field]`| Removes `field` from object.
    | `field in obj` | Checks whether `field` is present in object.
 
