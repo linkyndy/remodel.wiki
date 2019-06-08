@@ -23,6 +23,16 @@ create_tables()
 
 The above call to `create_tables()` creates a table named `users` in RethinkDB.
 
+## Configure database connection
+
+Setups are widely different, so here's how you need to configure remodel in order to connect to your RethinkDB database:
+
+```python
+from remodel.connection import pool
+
+pool.configure(host='localhost', port=28015, auth_key=None, user='admin', password='', db='test')
+```
+
 ## Playing with our model
 
 remodel features [CRUD](http://en.wikipedia.org/wiki/Create,_read,_update_and_delete) support for declared models. So, continuing with our example, you can create an object:
