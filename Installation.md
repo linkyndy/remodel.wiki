@@ -15,7 +15,7 @@ To benefit from the latest changes in the code base, do either:
 ```bash
 git clone git@github.com:linkyndy/remodel.git
 cd remodel
-pip install -e .
+pip install -e .[dev]
 ```
 
 or
